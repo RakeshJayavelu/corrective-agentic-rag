@@ -1,0 +1,242 @@
+[
+  {
+    "id": "direct-01",
+    "question": "What is the daily spending limit for the Standard tier?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["transaction-limits"],
+    "reference_answer": "The daily spending limit for the Standard tier is $5,000."
+  },
+  {
+    "id": "direct-02",
+    "question": "Within how many days of the purchase must a refund be requested?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["refund-policy"],
+    "reference_answer": "A refund must be requested within 30 days of the purchase date."
+  },
+  {
+    "id": "direct-03",
+    "question": "What is the deadline for filing a card dispute?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["disputes-and-chargebacks"],
+    "reference_answer": "A card dispute must be filed within 120 days of the transaction date."
+  },
+  {
+    "id": "direct-04",
+    "question": "Which documents are accepted as proof of address?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["identity-verification"],
+    "reference_answer": "A utility bill, a bank statement or a tenancy agreement, dated within the last 90 days and showing the customer's full name."
+  },
+  {
+    "id": "direct-05",
+    "question": "What is the fee for an instant withdrawal to a bank account?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["fees"],
+    "reference_answer": "The fee for an instant withdrawal to a bank account is 1.5% of the amount, with a minimum fee of $0.50."
+  },
+  {
+    "id": "direct-06",
+    "question": "Within how many hours should a lost or stolen card be reported?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["account-security"],
+    "reference_answer": "A lost or stolen card should be reported within 24 hours, in the app or by phone."
+  },
+  {
+    "id": "direct-07",
+    "question": "When is the money from a failed transaction returned to the wallet?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["failed-transactions"],
+    "reference_answer": "Money from a failed transaction is returned to the wallet automatically within 3 business days."
+  },
+  {
+    "id": "direct-08",
+    "question": "What is the minimum payout amount for merchant settlement?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["merchant-settlement"],
+    "reference_answer": "The minimum payout amount for merchant settlement is $25."
+  },
+  {
+    "id": "direct-09",
+    "question": "How many countries are supported for international transfers?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["international-transfers"],
+    "reference_answer": "International transfers are supported to 46 countries in 28 currencies."
+  },
+  {
+    "id": "direct-10",
+    "question": "What happens to the remaining balance when an account is closed?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["account-closure"],
+    "reference_answer": "The remaining balance is paid to the linked bank account within 5 business days."
+  },
+  {
+    "id": "direct-11",
+    "question": "How many points does card spending earn per dollar?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["rewards-program"],
+    "reference_answer": "Card spending earns 2 points per dollar."
+  },
+  {
+    "id": "direct-12",
+    "question": "During which hours is phone support open?",
+    "category": "direct",
+    "expected_status": "answered",
+    "expected_sources": ["support-service-levels"],
+    "reference_answer": "Phone support is open from 7 am to 10 pm every day of the year."
+  },
+  {
+    "id": "vague-01",
+    "question": "What is the weekend fee for FX?",
+    "category": "vague",
+    "expected_status": "answered",
+    "expected_sources": ["international-transfers"],
+    "reference_answer": "A weekend currency conversion carries an extra fee of 0.4% on top of the normal 0.45% conversion margin."
+  },
+  {
+    "id": "vague-02",
+    "question": "What limit do I get if I skip KYC?",
+    "category": "vague",
+    "expected_status": "answered",
+    "expected_sources": ["identity-verification"],
+    "reference_answer": "A customer who skips identity verification stays on the Starter tier, with a single limit of $250 per month for all spending."
+  },
+  {
+    "id": "vague-03",
+    "question": "Can support disable 2FA?",
+    "category": "vague",
+    "expected_status": "answered",
+    "expected_sources": ["account-security"],
+    "reference_answer": "No. Support agents cannot disable two-factor authentication for a customer; a customer who loses the second device uses a backup code or passes the identity check again."
+  },
+  {
+    "id": "vague-04",
+    "question": "Will OTP mistakes lock my card?",
+    "category": "vague",
+    "expected_status": "answered",
+    "expected_sources": ["account-security"],
+    "reference_answer": "Yes. Entering the wrong one-time passcode 3 times in a row locks card payments and sign-in for 30 minutes."
+  },
+  {
+    "id": "vague-05",
+    "question": "What is the SLA on a refund complaint?",
+    "category": "vague",
+    "expected_status": "answered",
+    "expected_sources": ["support-service-levels"],
+    "reference_answer": "A complaint about a refund is treated as urgent and gets a first response within 2 hours at any time of day."
+  },
+  {
+    "id": "vague-06",
+    "question": "Is MDR waived during a dispute?",
+    "category": "vague",
+    "expected_status": "answered",
+    "expected_sources": ["merchant-settlement"],
+    "reference_answer": "No. The merchant discount rate is not waived while a dispute is open."
+  },
+  {
+    "id": "vague-07",
+    "question": "Does a P2P request ever expire?",
+    "category": "vague",
+    "expected_status": "answered",
+    "expected_sources": ["transaction-limits"],
+    "reference_answer": "Yes. A peer-to-peer payment request that nobody answers expires after 7 days and no money moves."
+  },
+  {
+    "id": "vague-08",
+    "question": "Is PII kept after closure?",
+    "category": "vague",
+    "expected_status": "answered",
+    "expected_sources": ["data-privacy"],
+    "reference_answer": "Yes. Personal data in payment records and identity documents is kept for 5 years after closure of the wallet."
+  },
+  {
+    "id": "vague-09",
+    "question": "What is the ATM charge abroad?",
+    "category": "vague",
+    "expected_status": "answered",
+    "expected_sources": ["fees"],
+    "reference_answer": "A cash machine withdrawal abroad carries a charge of $3.50 plus 1% of the amount withdrawn."
+  },
+  {
+    "id": "vague-10",
+    "question": "Is there an NSF fee or penalty?",
+    "category": "vague",
+    "expected_status": "answered",
+    "expected_sources": ["failed-transactions"],
+    "reference_answer": "No. A payment stopped for insufficient funds carries no penalty and no fee from Tallybrook, although the merchant may apply its own rules."
+  },
+  {
+    "id": "unanswerable-01",
+    "question": "What interest does a savings pot earn each year?",
+    "category": "unanswerable",
+    "expected_status": "abstained",
+    "expected_sources": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "unanswerable-02",
+    "question": "Can I trade cryptocurrency or stocks in the app?",
+    "category": "unanswerable",
+    "expected_status": "abstained",
+    "expected_sources": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "unanswerable-03",
+    "question": "What is the overdraft borrowing allowance?",
+    "category": "unanswerable",
+    "expected_status": "abstained",
+    "expected_sources": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "unanswerable-04",
+    "question": "Can two people share a joint wallet?",
+    "category": "unanswerable",
+    "expected_status": "abstained",
+    "expected_sources": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "unanswerable-05",
+    "question": "Which accounting software can merchants connect for invoices?",
+    "category": "unanswerable",
+    "expected_status": "abstained",
+    "expected_sources": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "unanswerable-06",
+    "question": "Is travel insurance included with the Plus card?",
+    "category": "unanswerable",
+    "expected_status": "abstained",
+    "expected_sources": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "unanswerable-07",
+    "question": "What is the boiling point of water at sea level?",
+    "category": "unanswerable",
+    "expected_status": "abstained",
+    "expected_sources": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "unanswerable-08",
+    "question": "Who wrote the novel Pride and Prejudice?",
+    "category": "unanswerable",
+    "expected_status": "abstained",
+    "expected_sources": [],
+    "reference_answer": ""
+  }
+]

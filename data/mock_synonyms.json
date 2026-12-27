@@ -1,0 +1,14 @@
+{
+  "kyc": "identity verification",
+  "2fa": "two-factor authentication",
+  "mfa": "two-factor authentication",
+  "otp": "one-time passcode",
+  "fx": "foreign exchange currency conversion",
+  "forex": "foreign exchange currency conversion",
+  "p2p": "peer-to-peer transfer",
+  "sla": "service level response time",
+  "mdr": "merchant discount rate",
+  "pii": "personal data",
+  "atm": "cash machine withdrawal",
+  "nsf": "insufficient funds balance"
+}
